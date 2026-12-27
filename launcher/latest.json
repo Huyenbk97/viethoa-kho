@@ -1,11 +1,15 @@
 {
-  "version": "1.0.2",
-  "notes": "Bỏ toàn bộ game mẫu. Thêm bản mở luôn không cần cài. Chuyển trang nhanh hơn.",
-  "pub_date": "2026-12-27T11:56:13.010Z",
+  "version": "1.0.3",
+  "notes": "Launcher tự cập nhật khi mở, không cần tải lại.",
+  "pub_date": "2026-12-27T13:06:48.809Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcWg3aUJ5OFhlZDJsbS9zR0lNMnhlQllpVUJrQklGOFFDdzFhN2MrOSs3R1Y4WnBYczJmQWdqWUJGVkp1QjkyQ0VVcGlCVTZiM0hwK0Q3SWpwcnlZVGQ1UTRPVlF5a0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzcyNTcyCWZpbGU6VmlldEhvYSBMYXVuY2hlcl8xLjAuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjIKRGZad2RwOU4vdVdqaFNZbEIxS3pubVRxS09VYitTM0F1RHlqZ1RzcC9RSnl5YzNaRWFEblhvbDd2QXlHUVd5aWZSY2pXbmVsN3ZiaEMxMS9VWCt0Qmc9PQo=",
-      "url": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/launcher/VietHoa%20Launcher_1.0.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcWg3aUJ5OFhlZDUxOFJwWkpvUXpqKzIxcUtOQzRvUTN1cU5VaHNHY0tpT1kreDhHRTR2T0thSTlYN2lwT054Tk1xQ3Vld0YybEJXbTBReTgwaFdyUm9XRThQREkvS3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzc2ODA4CWZpbGU6VmlldEhvYSBMYXVuY2hlcl8xLjAuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjMKaE9pNUVSdnJQV2tmUmZNWit5WWR3NDNadDkxWEhRY3ladmMwMUlLQThrZy9LSE9uNnVxUmJkanlNUEN4KzM2WXIzMDltemVDOWJoQjFTTTJLNkJFRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/launcher/VietHoa%20Launcher_1.0.3_x64-setup.exe"
+    },
+    "windows-x86_64-portable": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcWg3aUJ5OFhlZC8yaTRSZUxpK2V5SU5ZNVRHTENoOUlYZjZEMS9mZ2xsMGtNVWZHaVZmSU8yeEdLQ3B5VlI1Qlkra2pBekNWYUhyR3hrQmhCYjRUK041b1FUWWF3K3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzc2ODA4CWZpbGU6VmlldEhvYSBMYXVuY2hlcl8xLjAuM19wb3J0YWJsZS5leGUKMzdiS0dhcTc5Q1h3amsrWmtsdjNBaGlPaWJqKzBtTWtJVk83LzEzdk51Qlk0Qm9CdTkvTzRjaG4rQWp2VE1ybG04cmNLZGJuUVlFbXJIaWk3cEN4RGc9PQo=",
+      "url": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/launcher/VietHoa%20Launcher_1.0.3_portable.exe"
     }
   }
 }
