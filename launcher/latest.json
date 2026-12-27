@@ -1,0 +1,11 @@
+{
+  "version": "1.0.1",
+  "notes": "Bản phát hành công khai đầu tiên, có sẵn địa chỉ kho Việt hóa.",
+  "pub_date": "2026-12-27T11:29:40.642Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcWg3aUJ5OFhlZHpsNmcvNFBtR2lTKzhLMkNjK1RHbDhIVE9BdVR2ZmkwU3J0VnE2cDBjY05jVkNMaktGTzd0dDJTNSthQi9RdzdUNzNzZTQ3RW1iZ0xZZnlucGpLMHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzcwOTgwCWZpbGU6VmlldEhvYSBMYXVuY2hlcl8xLjAuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjEKZUtSV293ay82WXllNlNDVnRTMWpiWEh2Z1c0RU44OUE5Y2hQM0k3eVoybkc0QUx1eFRINVQzeHh3MzVRNzZ4SkM2WVg0VFlLSFNqeExhcno1MGg5QXc9PQo=",
+      "url": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/launcher/VietHoa%20Launcher_1.0.1_x64-setup.exe"
+    }
+  }
+}
