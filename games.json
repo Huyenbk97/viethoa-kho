@@ -665,6 +665,142 @@
       "author": "",
       "steamAppId": 4179020,
       "executable": "SHB.exe"
+    },
+    {
+      "id": "somerville",
+      "name": "Somerville",
+      "slug": "somerville",
+      "description": "Game phiêu lưu giải đố về một người cha đi tìm gia đình sau thảm họa ập xuống Trái Đất. Game rất ít chữ, bản này dịch menu và phần cài đặt sang tiếng Việt.",
+      "translationDescription": "Bản dịch tiếng Việt cho Somerville.",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1671410/library_600x900_2x.jpg",
+      "banner": "https://cdn.akamai.steamstatic.com/steam/apps/1671410/library_hero.jpg",
+      "logo": "https://cdn.akamai.steamstatic.com/steam/apps/1671410/logo.png",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671410/ss_0ba90f93378b7e07587b3dec2b101f1595e3ac8a.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671410/ss_bfa6b1d1d6d5eb0ee10af3add23d6ad8f306b6ea.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671410/ss_982d8401f36076a8133278b81bf064a1e5984398.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671410/ss_3f8b99a90ec3ec87019b784feb0b7e952ecbc31b.1920x1080.jpg"
+      ],
+      "genres": [
+        "Phiêu lưu"
+      ],
+      "platforms": [
+        "Steam"
+      ],
+      "status": "completed",
+      "progress": 100,
+      "releaseDate": "2026-12-27",
+      "featured": false,
+      "isHot": false,
+      "hasVoice": false,
+      "epicAppName": null,
+      "installPath": "",
+      "installGuide": [
+        "Nếu đã cài bằng bộ cài .exe cũ, hãy mở bộ cài đó và gỡ Việt hóa trước.",
+        "Thoát game trước khi cài."
+      ],
+      "knownIssues": [],
+      "team": [],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "content": "Phát hành lần đầu."
+        }
+      ],
+      "translationVersion": "1.0.0",
+      "supportedGameVersions": [],
+      "downloadUrl": "",
+      "sizeBytes": 0,
+      "sha256": "",
+      "packages": [
+        {
+          "format": "diff",
+          "downloadUrl": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/patches/somerville-1.0.0.zip",
+          "sizeBytes": 306013,
+          "sha256": "7084d8be337e3100822f68bc35468f4c52443bbb8c313753f2d66464a8963e0b",
+          "gameVersions": [],
+          "originalFiles": {
+            "Somerville_Data/sharedassets0.assets": "785bbd4644815f2922825f546496c643ef6d5530dda731abe84650b6f289859e",
+            "Somerville_Data/StreamingAssets/aa/catalog.json": "67449f2120564dae078719333745f9ed0214723057b1b770e36c13738bd6ded6",
+            "Somerville_Data/StreamingAssets/aa/StandaloneWindows64/localization-string-tables-english(unitedkingdom)(en-gb)_assets_all.bundle": "4a43ec649a811bcbb4b5609bd26b461ae77060fc0a52b617ce3594f0a20daee3",
+            "Somerville_Data/StreamingAssets/aa/StandaloneWindows64/localization-string-tables-english(unitedstates)(en-us)_assets_all.bundle": "4f9a960ba8e3ca061bba638b3ecbb19a944cea7ed988b8815a47b8987d003cfb"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "author": "TheRedTeam",
+      "steamAppId": 1671410,
+      "executable": "Somerville.exe"
+    },
+    {
+      "id": "moon-sweepers",
+      "name": "Moon Sweepers",
+      "slug": "moon-sweepers",
+      "description": "Game làm công nhân trên Mặt Trăng, chơi một mình hoặc cùng bạn bè. Giao diện, hợp đồng lao động, hướng dẫn máy móc và phần cốt truyện đã được dịch sang tiếng Việt.",
+      "translationDescription": "Bản dịch tiếng Việt cho Moon Sweepers.",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg?t=1797545746",
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg?t=1797545746",
+      "logo": "",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/706314331b3f2848baafc87905428b32e380b187/ss_706314331b3f2848baafc87905428b32e380b187.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/6985c316ef6f0988ea33b17954c097268134e3d1/ss_6985c316ef6f0988ea33b17954c097268134e3d1.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/76c76f72cc035c7e0fc49ea971e0bf1c6e1ba6fa/ss_76c76f72cc035c7e0fc49ea971e0bf1c6e1ba6fa.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/20a903f07aa2753cc99f11e26f08784f52ce5560/ss_20a903f07aa2753cc99f11e26f08784f52ce5560.1920x1080.jpg"
+      ],
+      "genres": [
+        "Hành động",
+        "Đơn giản",
+        "Indie",
+        "Mô phỏng",
+        "Chiến thuật"
+      ],
+      "platforms": [
+        "Steam"
+      ],
+      "status": "completed",
+      "progress": 100,
+      "releaseDate": "2026-12-27",
+      "featured": false,
+      "isHot": false,
+      "hasVoice": false,
+      "epicAppName": null,
+      "installPath": "",
+      "installGuide": [
+        "Nếu đã cài bằng bộ cài .exe cũ, hãy mở bộ cài đó và gỡ Việt hóa trước.",
+        "Thoát game trước khi cài.",
+        "Nếu game vẫn hiện tiếng Anh, vào SETTINGS, LANGUAGE và chọn Русский."
+      ],
+      "knownIssues": [],
+      "team": [],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "content": "Phát hành lần đầu."
+        }
+      ],
+      "translationVersion": "1.0.0",
+      "supportedGameVersions": [],
+      "downloadUrl": "",
+      "sizeBytes": 0,
+      "sha256": "",
+      "packages": [
+        {
+          "format": "diff",
+          "downloadUrl": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/patches/moon-sweepers-1.0.0.zip",
+          "sizeBytes": 307700,
+          "sha256": "3103265bf74497a862b06584167870246f9cd3735716b8fad5cc2846ddda7538",
+          "gameVersions": [],
+          "originalFiles": {
+            "MoonSweepers_Data/resources.assets": "ca7bb2a65a4a84a444b448d82f7c68be4b170fc5359c90313a4bcaaa7736dc40"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "author": "THE RED TEAM",
+      "steamAppId": 5335510,
+      "executable": "MoonSweepers.exe"
     }
   ],
   "news": [],
