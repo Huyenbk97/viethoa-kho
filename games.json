@@ -597,6 +597,61 @@
       "author": "",
       "steamAppId": 4019220,
       "executable": "Dressmaker.exe"
+    },
+    {
+      "id": "summer-s-heartbeat",
+      "name": "Summer's Heartbeat",
+      "slug": "summer-s-heartbeat",
+      "description": "Phim tương tác người đóng của Hàn Quốc: chàng trai ngập nợ trốn về quê và vướng vào chuyện tình cảm với nhiều cô gái trong làng. Lời thoại của cả 11 chương đã được dịch sang tiếng Việt. Game có cảnh nhạy cảm, dành cho người từ 18 tuổi.",
+      "translationDescription": "Bản dịch tiếng Việt cho Summer's Heartbeat.",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4179020/de1d6629a04c6e90f609b1d9fad272169182444c/header.jpg?t=1794184742",
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4179020/de1d6629a04c6e90f609b1d9fad272169182444c/header.jpg?t=1794184742",
+      "logo": "",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4179020/41e6f7631ecfb65456ef78e192c6db6dfa62bba2/ss_41e6f7631ecfb65456ef78e192c6db6dfa62bba2.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4179020/a156296d02e1ef452f3f8e4c25ed9582a8ba1047/ss_a156296d02e1ef452f3f8e4c25ed9582a8ba1047.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4179020/64ec95e2a2e4a75532ee9896de5fcd336a62e6cd/ss_64ec95e2a2e4a75532ee9896de5fcd336a62e6cd.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4179020/25059676c2a23c9ce7b9facf264a26caec0d371d/ss_25059676c2a23c9ce7b9facf264a26caec0d371d.1920x1080.jpg"
+      ],
+      "genres": [
+        "Phiêu lưu",
+        "Nhập vai (RPG)",
+        "Mô phỏng"
+      ],
+      "platforms": [
+        "Steam"
+      ],
+      "status": "completed",
+      "progress": 100,
+      "supportedGameVersions": [],
+      "releaseDate": "2026-12-27",
+      "featured": false,
+      "isHot": false,
+      "hasVoice": false,
+      "epicAppName": null,
+      "installPath": "",
+      "installGuide": [
+        "Nếu đã cài bằng bộ cài .exe cũ, hãy mở bộ cài đó và gỡ Việt hóa trước.",
+        "Thoát game trước khi cài.",
+        "Trong game, mở Cài đặt và chọn ngôn ngữ Tiếng Việt."
+      ],
+      "knownIssues": [],
+      "team": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-27",
+          "content": "Phát hành lần đầu."
+        }
+      ],
+      "translationVersion": "1.0",
+      "downloadUrl": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/patches/summer-s-heartbeat-1.0.zip",
+      "sizeBytes": 3089335,
+      "sha256": "f73ce0390d17907de639ad21c9bcd84b5a0748650b6904754c9992612ab69c30",
+      "updatedAt": "2026-12-27",
+      "author": "",
+      "steamAppId": 4179020,
+      "executable": "SHB.exe"
     }
   ],
   "news": [],
