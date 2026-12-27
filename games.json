@@ -1,0 +1,61 @@
+{
+  "games": [
+    {
+      "id": "black-the-fall",
+      "name": "Black The Fall",
+      "slug": "black-the-fall",
+      "description": "Sau hàng chục năm lao động khổ sai, một người thợ máy già tìm cách trốn khỏi chế độ độc tài. Trên đường đi, ông kết bạn với một chú robot bị bỏ rơi. Cả hai cùng giải đố để thoát khỏi thế giới u ám này.",
+      "translationDescription": "Bản dịch tiếng Việt cho Black The Fall trên Steam.",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/308060/library_600x900_2x.jpg",
+      "banner": "https://cdn.akamai.steamstatic.com/steam/apps/308060/library_hero.jpg",
+      "logo": "https://cdn.akamai.steamstatic.com/steam/apps/308060/logo.png",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/308060/ss_f512eb76ab861b65f22807177508383bf0caabdf.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/308060/ss_bb9d8ce0d31088e71a6cf749cd50002ad1d9837a.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/308060/ss_9641e4221ce7973fc3e1a51421efc9d2f1438646.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/308060/ss_9d34dd7619fbfe5508fc7dddd8b223c23d1ec9be.1920x1080.jpg"
+      ],
+      "genres": [
+        "Hành động",
+        "Phiêu lưu",
+        "Giải đố"
+      ],
+      "platforms": [
+        "Steam"
+      ],
+      "status": "completed",
+      "progress": 100,
+      "translationVersion": "1.0.0",
+      "supportedGameVersions": [],
+      "downloadUrl": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/patches/black-the-fall-1.0.0.zip",
+      "sizeBytes": 20610431,
+      "sha256": "7fbf1bde6ac6029b32d47381164dccd0b37f7b01fecd5d7895d9e21b358d70c7",
+      "releaseDate": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "author": "THE RED TEAM",
+      "featured": true,
+      "isHot": false,
+      "hasVoice": false,
+      "steamAppId": 308060,
+      "epicAppName": null,
+      "executable": "BlackTheFall.exe",
+      "installPath": "",
+      "installGuide": [
+        "Nếu đã cài bằng bộ cài .exe cũ, hãy mở bộ cài đó và gỡ Việt hóa trước.",
+        "Thoát game trước khi cài.",
+        "Giữ ngôn ngữ trong game là tiếng Anh."
+      ],
+      "knownIssues": [],
+      "team": [],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "content": "Phát hành lần đầu."
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "links": {}
+}
