@@ -1,11 +1,11 @@
 {
-  "version": "1.0.1",
-  "notes": "Bản phát hành công khai đầu tiên, có sẵn địa chỉ kho Việt hóa.",
-  "pub_date": "2026-12-27T11:29:40.642Z",
+  "version": "1.0.2",
+  "notes": "Bỏ toàn bộ game mẫu. Thêm bản mở luôn không cần cài. Chuyển trang nhanh hơn.",
+  "pub_date": "2026-12-27T11:56:13.010Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcWg3aUJ5OFhlZHpsNmcvNFBtR2lTKzhLMkNjK1RHbDhIVE9BdVR2ZmkwU3J0VnE2cDBjY05jVkNMaktGTzd0dDJTNSthQi9RdzdUNzNzZTQ3RW1iZ0xZZnlucGpLMHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzcwOTgwCWZpbGU6VmlldEhvYSBMYXVuY2hlcl8xLjAuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjEKZUtSV293ay82WXllNlNDVnRTMWpiWEh2Z1c0RU44OUE5Y2hQM0k3eVoybkc0QUx1eFRINVQzeHh3MzVRNzZ4SkM2WVg0VFlLSFNqeExhcno1MGg5QXc9PQo=",
-      "url": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/launcher/VietHoa%20Launcher_1.0.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcWg3aUJ5OFhlZDJsbS9zR0lNMnhlQllpVUJrQklGOFFDdzFhN2MrOSs3R1Y4WnBYczJmQWdqWUJGVkp1QjkyQ0VVcGlCVTZiM0hwK0Q3SWpwcnlZVGQ1UTRPVlF5a0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzcyNTcyCWZpbGU6VmlldEhvYSBMYXVuY2hlcl8xLjAuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjIKRGZad2RwOU4vdVdqaFNZbEIxS3pubVRxS09VYitTM0F1RHlqZ1RzcC9RSnl5YzNaRWFEblhvbDd2QXlHUVd5aWZSY2pXbmVsN3ZiaEMxMS9VWCt0Qmc9PQo=",
+      "url": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/launcher/VietHoa%20Launcher_1.0.2_x64-setup.exe"
     }
   }
 }
