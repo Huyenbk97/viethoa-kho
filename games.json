@@ -544,6 +544,59 @@
       "author": "THE RED TEAM",
       "steamAppId": 798460,
       "executable": "NinoKuni_WotWW_Remastered.exe"
+    },
+    {
+      "id": "dressmaker",
+      "name": "Dressmaker",
+      "slug": "dressmaker",
+      "description": "Trò chơi thủ công nhẹ nhàng về nghề may váy: chọn vải, cắt rập rồi ráp từng mảnh thành chiếc váy hoàn chỉnh. Phần chữ trong game đã được dịch sang tiếng Việt.",
+      "translationDescription": "Bản dịch tiếng Việt cho Dressmaker.",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1797584132",
+      "banner": "https://cdn.akamai.steamstatic.com/steam/apps/4019220/library_hero.jpg",
+      "logo": "",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/6b964f0ee4ad9041718877ec563b0079c3353ce1/ss_6b964f0ee4ad9041718877ec563b0079c3353ce1.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/9324e5f5fcaec804ef925bc5e79e8f3f15dfe329/ss_9324e5f5fcaec804ef925bc5e79e8f3f15dfe329.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/5a0c735e4ad61e32550704fc22a9864c3af9b16f/ss_5a0c735e4ad61e32550704fc22a9864c3af9b16f.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/e7426269a07832be128e05f6a62f5c9bc0654569/ss_e7426269a07832be128e05f6a62f5c9bc0654569.1920x1080.jpg"
+      ],
+      "genres": [
+        "Đơn giản",
+        "Mô phỏng"
+      ],
+      "platforms": [
+        "Steam"
+      ],
+      "status": "completed",
+      "progress": 100,
+      "supportedGameVersions": [],
+      "releaseDate": "2026-12-27",
+      "featured": false,
+      "isHot": false,
+      "hasVoice": false,
+      "epicAppName": null,
+      "installPath": "",
+      "installGuide": [
+        "Nếu đã cài bằng bộ cài .exe cũ, hãy mở bộ cài đó và gỡ Việt hóa trước.",
+        "Thoát game trước khi cài."
+      ],
+      "knownIssues": [],
+      "team": [],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "content": "Phát hành lần đầu."
+        }
+      ],
+      "translationVersion": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/patches/dressmaker-1.0.0.zip",
+      "sizeBytes": 54673737,
+      "sha256": "1291f7a0bf6481e8ecd1776201fba6c461f6a2b85ca207195b17657e3a0cde31",
+      "updatedAt": "2026-12-27",
+      "author": "",
+      "steamAppId": 4019220,
+      "executable": "Dressmaker.exe"
     }
   ],
   "news": [],
