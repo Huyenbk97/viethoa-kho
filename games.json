@@ -100,6 +100,58 @@
       "author": "THE RED TEAM",
       "steamAppId": 3669620,
       "executable": "WarhammerSurvivors.exe"
+    },
+    {
+      "id": "mass-effect-2",
+      "name": "Mass Effect 2",
+      "slug": "mass-effect-2",
+      "description": "Nhập vai hành động khoa học viễn tưởng. Shepard tập hợp đồng đội và tinh nhuệ của thiên hà để chống lại cuộc xâm lược của Reaper. Bản này đã được Việt hóa phần chữ trong game.",
+      "translationDescription": "Bản dịch tiếng Việt cho Mass Effect 2.",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/24980/library_600x900_2x.jpg",
+      "banner": "https://cdn.akamai.steamstatic.com/steam/apps/24980/library_hero.jpg",
+      "logo": "https://cdn.akamai.steamstatic.com/steam/apps/24980/logo.png",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24980/ss_c94c2461a97c14d23875a68012c3ce3b92e0370c.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24980/ss_befec026b5bb1e983bd5aa869b946ee6ad7ea847.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24980/ss_e6aefc7a5e88c2a26061270ff91dfbed3938e196.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24980/ss_a8886a0a281d2517e3ad190eab991d469d434312.1920x1080.jpg"
+      ],
+      "genres": [
+        "Nhập vai (RPG)"
+      ],
+      "platforms": [
+        "Steam"
+      ],
+      "status": "completed",
+      "progress": 100,
+      "supportedGameVersions": [],
+      "releaseDate": "2026-12-27",
+      "featured": false,
+      "isHot": false,
+      "hasVoice": false,
+      "epicAppName": null,
+      "installPath": "",
+      "installGuide": [
+        "Nếu đã cài bằng bộ cài .exe cũ, hãy mở bộ cài đó và gỡ Việt hóa trước.",
+        "Thoát game trước khi cài."
+      ],
+      "knownIssues": [],
+      "team": [],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "content": "Phát hành lần đầu."
+        }
+      ],
+      "translationVersion": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/patches/mass-effect-2-1.0.0.zip",
+      "sizeBytes": 14890165,
+      "sha256": "9894b29eede6ff208691eb48efe121a43acf4b68b86b9d034733959dce61ab1e",
+      "updatedAt": "2026-12-27",
+      "author": "",
+      "steamAppId": 24980,
+      "executable": "Binaries/MassEffect2.exe"
     }
   ],
   "news": [],
