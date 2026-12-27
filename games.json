@@ -59,13 +59,23 @@
       "id": "warhammer-survivors",
       "name": "Warhammer Survivors",
       "slug": "warhammer-survivors",
-      "description": "Trò chơi hành động sinh tồn theo phong cách Warhammer: điều khiển nhân vật đánh quái thành từng đợt và nâng cấp khi lên cấp. Bản này đã được Việt hóa giao diện và thoại.",
+      "description": "Trò chơi hành động sinh tồn theo phong cách Warhammer: điều khiển nhân vật đánh quái thành từng đợt và nâng cấp khi lên cấp. Phần chữ trong game đã được dịch sang tiếng Việt.",
       "translationDescription": "Bản dịch tiếng Việt cho Warhammer Survivors.",
-      "cover": "",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669620/dc61fccdeec6b05a58fbcdd7b1d0bbbe1f6999ea/header.jpg?t=1796813248",
       "banner": "https://cdn.akamai.steamstatic.com/steam/apps/3669620/library_hero.jpg",
       "logo": "",
-      "screenshots": [],
-      "genres": [],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669620/c6e36d81430debe41144ee7a29851b72e393efd2/ss_c6e36d81430debe41144ee7a29851b72e393efd2.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669620/d952a4205d73e6f5e98439fd93b9519cba128c74/ss_d952a4205d73e6f5e98439fd93b9519cba128c74.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669620/1712fd2c139929929c544c6728d962e27707b05f/ss_1712fd2c139929929c544c6728d962e27707b05f.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669620/1b4085d794f4db6548623cab527c4bedcf427a2d/ss_1b4085d794f4db6548623cab527c4bedcf427a2d.1920x1080.jpg"
+      ],
+      "genres": [
+        "Hành động",
+        "Đơn giản",
+        "Indie",
+        "Nhập vai (RPG)"
+      ],
       "platforms": [
         "Steam"
       ],
@@ -133,7 +143,8 @@
       "installPath": "",
       "installGuide": [
         "Nếu đã cài bằng bộ cài .exe cũ, hãy mở bộ cài đó và gỡ Việt hóa trước.",
-        "Thoát game trước khi cài."
+        "Thoát game trước khi cài.",
+        "Bật Phụ đề (Subtitles: On) trong phần tùy chỉnh của game để thấy hội thoại tiếng Việt."
       ],
       "knownIssues": [],
       "team": [],
@@ -149,9 +160,390 @@
       "sizeBytes": 14890165,
       "sha256": "9894b29eede6ff208691eb48efe121a43acf4b68b86b9d034733959dce61ab1e",
       "updatedAt": "2026-12-27",
-      "author": "",
+      "author": "THE RED TEAM",
       "steamAppId": 24980,
       "executable": "Binaries/MassEffect2.exe"
+    },
+    {
+      "id": "love-is-all-around-echoes-of-yesterday",
+      "name": "Love is All Around: Echoes of Yesterday",
+      "slug": "love-is-all-around-echoes-of-yesterday",
+      "description": "Game tương tác bằng phim người đóng, kể về Cố Dịch trong những ngày cuối đời sinh viên. Cậu lần lượt gặp sáu cô gái tính cách khác hẳn nhau, và lựa chọn của bạn quyết định câu chuyện đi về đâu.",
+      "translationDescription": "Bản dịch tiếng Việt cho Love is All Around: Echoes of Yesterday.",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/3099660/library_600x900_2x.jpg",
+      "banner": "https://cdn.akamai.steamstatic.com/steam/apps/3099660/library_hero.jpg",
+      "logo": "https://cdn.akamai.steamstatic.com/steam/apps/3099660/logo.png",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099660/ss_5890f2d89a41cccd07ba8a75528c9b03a31c595c.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099660/ss_07e153571c7fab96062ebb0ed47260ec8c37c2ce.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099660/ss_8e1794b27f24035d8e3d32f8c0dac18dc477fd03.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3099660/ss_ddb3e6614195bbf5a394e3ae79c0fd5eb8d3c0a6.1920x1080.jpg"
+      ],
+      "genres": [
+        "Phiêu lưu",
+        "Indie",
+        "Nhập vai (RPG)",
+        "Mô phỏng",
+        "Chiến thuật"
+      ],
+      "platforms": [
+        "Steam"
+      ],
+      "status": "completed",
+      "progress": 100,
+      "supportedGameVersions": [],
+      "releaseDate": "2026-12-27",
+      "featured": false,
+      "isHot": false,
+      "hasVoice": false,
+      "epicAppName": null,
+      "installPath": "",
+      "installGuide": [
+        "Nếu đã cài bằng bộ cài .exe cũ, hãy mở bộ cài đó và gỡ Việt hóa trước.",
+        "Thoát game trước khi cài.",
+        "Giữ ngôn ngữ trong game ở chế độ English để hiển thị bản Việt hóa."
+      ],
+      "knownIssues": [],
+      "team": [],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "content": "Phát hành lần đầu."
+        }
+      ],
+      "translationVersion": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/patches/love-is-all-around-echoes-of-yesterday-1.0.0.zip",
+      "sizeBytes": 444482,
+      "sha256": "c0a4a50c5f23d2579b99f62b320bea71dfeb8dce62084d3135d93fd41de42157",
+      "updatedAt": "2026-12-27",
+      "author": "THE RED TEAM",
+      "steamAppId": 3099660,
+      "executable": "WDHD5.exe"
+    },
+    {
+      "id": "castlevania-belmont-s-curse",
+      "name": "Castlevania Belmont's Curse",
+      "slug": "castlevania-belmont-s-curse",
+      "description": "Game hành động khám phá 2D, lấy bối cảnh 23 năm sau Dracula's Curse. Bạn vào vai Rose Belmont, người thừa kế dòng họ săn ma cà rồng, và lần theo một lời nguyền mới.",
+      "translationDescription": "Bản dịch tiếng Việt cho Castlevania Belmont's Curse.",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/6b65aec2c398006aea8b76e1463cc34d0e4ba68b/header.jpg?t=1796948938",
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/6b65aec2c398006aea8b76e1463cc34d0e4ba68b/header.jpg?t=1796948938",
+      "logo": "",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/4cf6d35e1d8c07fc552a59c970ed9af490ce75a5/ss_4cf6d35e1d8c07fc552a59c970ed9af490ce75a5.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/6bb79c2cde71c05a1c941c7c12ed0a626b89ad98/ss_6bb79c2cde71c05a1c941c7c12ed0a626b89ad98.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/2d5f82625b0d0ba1df860913d0c2cd75c1dd9d7a/ss_2d5f82625b0d0ba1df860913d0c2cd75c1dd9d7a.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231820/392991c1fefd76454e9c73512504c211730fb134/ss_392991c1fefd76454e9c73512504c211730fb134.1920x1080.jpg"
+      ],
+      "genres": [
+        "Hành động",
+        "Nhập vai (RPG)"
+      ],
+      "platforms": [
+        "Steam"
+      ],
+      "status": "completed",
+      "progress": 100,
+      "supportedGameVersions": [],
+      "releaseDate": "2026-12-27",
+      "featured": false,
+      "isHot": false,
+      "hasVoice": false,
+      "epicAppName": null,
+      "installPath": "",
+      "installGuide": [
+        "Nếu đã cài bằng bộ cài .exe cũ, hãy mở bộ cài đó và gỡ Việt hóa trước.",
+        "Thoát game trước khi cài."
+      ],
+      "knownIssues": [],
+      "team": [],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "content": "Phát hành lần đầu."
+        }
+      ],
+      "translationVersion": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/patches/castlevania-belmont-s-curse-1.0.0.zip",
+      "sizeBytes": 969021,
+      "sha256": "45e5bf16d22cf27147c0084d638ed1e87f4304d083a5b322e601ffb415ff0919",
+      "updatedAt": "2026-12-27",
+      "author": "THE RED TEAM",
+      "steamAppId": 4231820,
+      "executable": "Castlevania Belmont's Curse.exe"
+    },
+    {
+      "id": "city-lights-love-bites",
+      "name": "City Lights Love Bites",
+      "slug": "city-lights-love-bites",
+      "description": "Visual novel hẹn hò, bản Season 0. Nhân vật chính bỏ việc, chuyển tới thành phố RoshVale và làm quen với sáu cô gái. Game có nội dung người lớn, chỉ dành cho người từ 18 tuổi.",
+      "translationDescription": "Bản dịch tiếng Việt cho City Lights Love Bites.",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/3011560/library_600x900_2x.jpg",
+      "banner": "https://cdn.akamai.steamstatic.com/steam/apps/3011560/library_hero.jpg",
+      "logo": "https://cdn.akamai.steamstatic.com/steam/apps/3011560/logo.png",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3011560/ss_fc5bf5c796db686226efa5ce50f2b6ebd7115012.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3011560/ss_db3a98ed2aa0738ec6d25a55caf1118a0902bbbd.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3011560/ss_b3237d23216362ff9833fb5913b98056b6be8fcb.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3011560/ss_406b00c7af1e9f3ca722ce33c87e63efbf390fa0.1920x1080.jpg"
+      ],
+      "genres": [
+        "Phiêu lưu",
+        "Đơn giản",
+        "Indie"
+      ],
+      "platforms": [
+        "Steam"
+      ],
+      "status": "completed",
+      "progress": 100,
+      "supportedGameVersions": [],
+      "releaseDate": "2026-12-27",
+      "featured": false,
+      "isHot": false,
+      "hasVoice": false,
+      "epicAppName": null,
+      "installPath": "",
+      "installGuide": [
+        "Nếu đã cài bằng bộ cài .exe cũ, hãy mở bộ cài đó và gỡ Việt hóa trước.",
+        "Thoát game trước khi cài."
+      ],
+      "knownIssues": [],
+      "team": [],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "content": "Phát hành lần đầu."
+        }
+      ],
+      "translationVersion": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/patches/city-lights-love-bites-1.0.0.zip",
+      "sizeBytes": 1565240,
+      "sha256": "77a53b6488f2e1ca91f828b1af904c65f613565c59935aed508e98b2f7b2f2ea",
+      "updatedAt": "2026-12-27",
+      "author": "THE RED TEAM",
+      "steamAppId": 3011560,
+      "executable": "CityLightsandLoveBites.exe"
+    },
+    {
+      "id": "city-lights-love-bites-season-1",
+      "name": "City Lights: Love Bites Season 1",
+      "slug": "city-lights-love-bites-season-1",
+      "description": "Phần tiếp theo của City Lights Love Bites. Bạn tỉnh dậy sau một lần khởi động lại bí ẩn với ký ức rời rạc, rồi nhập học ở học viện và dần lần ra hệ thống ẩn sau thành phố. Game có nội dung người lớn, chỉ dành cho người từ 18 tuổi.",
+      "translationDescription": "Bản dịch tiếng Việt cho City Lights: Love Bites Season 1.",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773840/0de1523543d6799cc8de997b6dff5980905fcc49/header.jpg?t=1782397615",
+      "banner": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773840/0de1523543d6799cc8de997b6dff5980905fcc49/header.jpg?t=1782397615",
+      "logo": "",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773840/04b5d4ed20472dca00891c1ae4e50b8f6ee6fe4a/ss_04b5d4ed20472dca00891c1ae4e50b8f6ee6fe4a.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773840/819e710a64acb14da55ee42b249a63d96a6a09c7/ss_819e710a64acb14da55ee42b249a63d96a6a09c7.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773840/faa4366ba63ff4c69e513bcd5efc790c19f7413f/ss_faa4366ba63ff4c69e513bcd5efc790c19f7413f.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773840/930fafac2148a34bcad26fb40cbe850237394c4c/ss_930fafac2148a34bcad26fb40cbe850237394c4c.1920x1080.jpg"
+      ],
+      "genres": [
+        "Phiêu lưu",
+        "Đơn giản",
+        "Indie"
+      ],
+      "platforms": [
+        "Steam"
+      ],
+      "status": "completed",
+      "progress": 100,
+      "supportedGameVersions": [],
+      "releaseDate": "2026-12-27",
+      "featured": false,
+      "isHot": false,
+      "hasVoice": false,
+      "epicAppName": null,
+      "installPath": "",
+      "installGuide": [
+        "Nếu đã cài bằng bộ cài .exe cũ, hãy mở bộ cài đó và gỡ Việt hóa trước.",
+        "Thoát game trước khi cài.",
+        "Vào game, chọn ngôn ngữ Tiếng Việt trong phần Language / Cài đặt."
+      ],
+      "knownIssues": [],
+      "team": [],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "content": "Phát hành lần đầu."
+        }
+      ],
+      "translationVersion": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/patches/city-lights-love-bites-season-1-1.0.0.zip",
+      "sizeBytes": 2145523,
+      "sha256": "19bdf30befa97df2ef87c17423ba52ddf19f9db15ca26d92286b21006eb1829e",
+      "updatedAt": "2026-12-27",
+      "author": "THE RED TEAM",
+      "steamAppId": 4773840,
+      "executable": "CityLightsandLoveBitesSeason1.exe"
+    },
+    {
+      "id": "projekt-passion",
+      "name": "Projekt Passion",
+      "slug": "projekt-passion",
+      "description": "Visual novel khoa học viễn tưởng pha hài hước, kể chuyến phiêu lưu qua nhiều hành tinh cùng một dàn nhân vật đa dạng. Game có nội dung người lớn, chỉ dành cho người từ 18 tuổi.",
+      "translationDescription": "Bản dịch tiếng Việt cho Projekt Passion.",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2173800/library_600x900_2x.jpg",
+      "banner": "https://cdn.akamai.steamstatic.com/steam/apps/2173800/library_hero.jpg",
+      "logo": "https://cdn.akamai.steamstatic.com/steam/apps/2173800/logo.png",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2173800/ss_284f67ee67f529ad6db4979f3a7240a3ba7cabeb.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2173800/ss_c1ecd5acd06330c98851bf649de0607bc59b2eea.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2173800/ss_4e31881109b68d152d90bf2098e5a02b1997ac63.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2173800/ss_2905957eca10ed3917b8e11a1e15a4a14b708ab3.1920x1080.jpg"
+      ],
+      "genres": [
+        "Đơn giản",
+        "Indie",
+        "Mô phỏng"
+      ],
+      "platforms": [
+        "Steam"
+      ],
+      "status": "completed",
+      "progress": 100,
+      "supportedGameVersions": [],
+      "releaseDate": "2026-12-27",
+      "featured": false,
+      "isHot": false,
+      "hasVoice": false,
+      "epicAppName": null,
+      "installPath": "",
+      "installGuide": [
+        "Nếu đã cài bằng bộ cài .exe cũ, hãy mở bộ cài đó và gỡ Việt hóa trước.",
+        "Thoát game trước khi cài."
+      ],
+      "knownIssues": [],
+      "team": [],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "content": "Phát hành lần đầu."
+        }
+      ],
+      "translationVersion": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/patches/projekt-passion-1.0.0.zip",
+      "sizeBytes": 4892648,
+      "sha256": "4dce547c5958c2ac0ebfaf4dc8b2486295bf6129eb473ce54bc9c799d00ad8ad",
+      "updatedAt": "2026-12-27",
+      "author": "THE RED TEAM",
+      "steamAppId": 2173800,
+      "executable": "ProjektPassion.exe"
+    },
+    {
+      "id": "iron-marines-invasion",
+      "name": "Iron Marines Invasion",
+      "slug": "iron-marines-invasion",
+      "description": "Game chiến thuật thời gian thực trong vũ trụ của Ironhide, hãng làm Kingdom Rush. Bạn chỉ huy các đội lính, anh hùng và cỗ máy chiến đấu, đi qua nhiều hành tinh để chặn một cuộc xâm lược.",
+      "translationDescription": "Bản dịch tiếng Việt cho Iron Marines Invasion.",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2187920/library_600x900_2x.jpg",
+      "banner": "https://cdn.akamai.steamstatic.com/steam/apps/2187920/library_hero.jpg",
+      "logo": "https://cdn.akamai.steamstatic.com/steam/apps/2187920/logo.png",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187920/ss_7dc1b0a309b9ad46ca3c92fe7e0c1e1bd48bbabc.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187920/ss_f99847c0791619f376d5963d4e37d3dd53e33cfe.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187920/ss_2ba2995bdce0dc04dbd66f73c7fedc13fd29d3b9.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187920/ss_252956e2cf7838e9c9cb2f6462e1060b6ba1f0b2.1920x1080.jpg"
+      ],
+      "genres": [
+        "Hành động",
+        "Indie",
+        "Chiến thuật"
+      ],
+      "platforms": [
+        "Steam"
+      ],
+      "status": "completed",
+      "progress": 100,
+      "supportedGameVersions": [],
+      "releaseDate": "2026-12-27",
+      "featured": false,
+      "isHot": false,
+      "hasVoice": false,
+      "epicAppName": null,
+      "installPath": "",
+      "installGuide": [
+        "Nếu đã cài bằng bộ cài .exe cũ, hãy mở bộ cài đó và gỡ Việt hóa trước.",
+        "Thoát game trước khi cài."
+      ],
+      "knownIssues": [],
+      "team": [],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "content": "Phát hành lần đầu."
+        }
+      ],
+      "translationVersion": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/patches/iron-marines-invasion-1.0.0.zip",
+      "sizeBytes": 79805902,
+      "sha256": "9ad369209915f745137bbe68dbd5e6f5bd169fead6719b9eca55b1d661231622",
+      "updatedAt": "2026-12-27",
+      "author": "THE RED TEAM",
+      "steamAppId": 2187920,
+      "executable": "IronMarinesInvasion.exe"
+    },
+    {
+      "id": "ni-no-kuni-wrath-of-the-white-witch-remastered",
+      "name": "Ni no Kuni Wrath of the White Witch Remastered",
+      "slug": "ni-no-kuni-wrath-of-the-white-witch-remastered",
+      "description": "Game nhập vai của LEVEL-5 với hình ảnh như phim hoạt hình. Cậu bé Oliver bước sang một thế giới khác để tìm cách cứu mẹ, học phép thuật và thu phục các sinh vật cùng chiến đấu.",
+      "translationDescription": "Bản dịch tiếng Việt cho Ni no Kuni Wrath of the White Witch Remastered.",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/798460/library_600x900_2x.jpg",
+      "banner": "https://cdn.akamai.steamstatic.com/steam/apps/798460/library_hero.jpg",
+      "logo": "https://cdn.akamai.steamstatic.com/steam/apps/798460/logo.png",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798460/ss_927a350f64c6e2be8a35df3e64e2110a6d725be4.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798460/ss_fbff13a7ce41a8d16fb86ada2448c949ce3f44f4.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798460/ss_735d5f82c30474999fee3e3b4cf7489ea091f39a.1920x1080.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798460/ss_6f7373dc36b55a37b70a81d65b8bba182e5c2207.1920x1080.jpg"
+      ],
+      "genres": [
+        "Hành động",
+        "Phiêu lưu",
+        "Nhập vai (RPG)"
+      ],
+      "platforms": [
+        "Steam"
+      ],
+      "status": "completed",
+      "progress": 100,
+      "supportedGameVersions": [],
+      "releaseDate": "2026-12-27",
+      "featured": false,
+      "isHot": false,
+      "hasVoice": false,
+      "epicAppName": null,
+      "installPath": "",
+      "installGuide": [
+        "Nếu đã cài bằng bộ cài .exe cũ, hãy mở bộ cài đó và gỡ Việt hóa trước.",
+        "Thoát game trước khi cài."
+      ],
+      "knownIssues": [],
+      "team": [],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "content": "Phát hành lần đầu."
+        }
+      ],
+      "translationVersion": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/patches/ni-no-kuni-wrath-of-the-white-witch-remastered-1.0.0.zip",
+      "sizeBytes": 53867856,
+      "sha256": "f02811daf2ed4dbb4708ade239b23156af7fa83870da54e34c95c0bb0c8088fb",
+      "updatedAt": "2026-12-27",
+      "author": "THE RED TEAM",
+      "steamAppId": 798460,
+      "executable": "NinoKuni_WotWW_Remastered.exe"
     }
   ],
   "news": [],
