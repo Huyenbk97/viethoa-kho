@@ -54,6 +54,52 @@
           "content": "Phát hành lần đầu."
         }
       ]
+    },
+    {
+      "id": "warhammer-survivors",
+      "name": "Warhammer Survivors",
+      "slug": "warhammer-survivors",
+      "description": "Trò chơi hành động sinh tồn theo phong cách Warhammer: điều khiển nhân vật đánh quái thành từng đợt và nâng cấp khi lên cấp. Bản này đã được Việt hóa giao diện và thoại.",
+      "translationDescription": "Bản dịch tiếng Việt cho Warhammer Survivors.",
+      "cover": "",
+      "banner": "https://cdn.akamai.steamstatic.com/steam/apps/3669620/library_hero.jpg",
+      "logo": "",
+      "screenshots": [],
+      "genres": [],
+      "platforms": [
+        "Steam"
+      ],
+      "status": "completed",
+      "progress": 100,
+      "supportedGameVersions": [],
+      "releaseDate": "2026-12-27",
+      "featured": false,
+      "isHot": false,
+      "hasVoice": false,
+      "epicAppName": null,
+      "installPath": "",
+      "installGuide": [
+        "Nếu đã cài bằng bộ cài .exe cũ, hãy mở bộ cài đó và gỡ Việt hóa trước.",
+        "Thoát game trước khi cài.",
+        "Lưu ý: Trong Settings của game, hãy giữ ngôn ngữ là English để hiển thị tiếng Việt."
+      ],
+      "knownIssues": [],
+      "team": [],
+      "changelog": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-27",
+          "content": "Phát hành lần đầu."
+        }
+      ],
+      "translationVersion": "1.0.4",
+      "downloadUrl": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/patches/warhammer-survivors-1.0.4.zip",
+      "sizeBytes": 23488386,
+      "sha256": "de7e63d6086260e3c0c9cee33fefebc79937a959dedf09ff15bc2fabeec6e81f",
+      "updatedAt": "2026-12-27",
+      "author": "THE RED TEAM",
+      "steamAppId": 3669620,
+      "executable": "WarhammerSurvivors.exe"
     }
   ],
   "news": [],
