@@ -53,6 +53,19 @@
           "date": "2026-12-27",
           "content": "Phát hành lần đầu."
         }
+      ],
+      "packages": [
+        {
+          "format": "diff",
+          "downloadUrl": "https://raw.githubusercontent.com/Huyenbk97/viethoa-kho/main/patches/black-the-fall-1.0.0-diff.zip",
+          "sizeBytes": 9286,
+          "sha256": "297cbaadbe56f45dff2636db60d8a5e81ab18141d222679a00b7a55a8dc2a051",
+          "gameVersions": [],
+          "originalFiles": {
+            "BlackTheFall_Data/resources.assets": "70da65d8a4b611114290c6559d3009a3158ec8cc8335c4f0d83fa45b70584424",
+            "BlackTheFall_Data/sharedassets1.assets": "2d25044ad2b2f2b589beb6f353f26ea5ed58490e3b84b4333598a1a63f3e7050"
+          }
+        }
       ]
     },
     {
